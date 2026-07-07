@@ -1,0 +1,19 @@
+#boxes .card{
+    min-height: 260px;
+}
+
+#accordionFlushExample {
+    text-align: start;
+}
+
+#instructors img{
+    width: 120px;
+    background: rgb(216, 211, 211);
+}
+
+/* Breakpoint for media */
+@media(min-width: 768px){
+    .news-input{
+        width: 50%;
+    }
+}
